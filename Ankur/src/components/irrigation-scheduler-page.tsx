@@ -25,7 +25,10 @@ const SimpleButton = forwardRef<
 SimpleButton.displayName = 'SimpleButton';
 
 const LanguageSelector = ({ selectedLanguage, onLanguageChange, variant }: { selectedLanguage: Language | null; onLanguageChange: (language: Language) => void; variant?: string; }) => {
-    const languages: Language[] = [{ code: 'en', name: 'English' }, { code: 'hi', name: 'हिन्दी' }];
+    const languages: Language[] = [
+        { code: 'en', name: 'English', nativeName: 'English', flag: '🇬🇧' },
+        { code: 'hi', name: 'हिन्दी', nativeName: 'हिन्दी', flag: '🇮🇳' }
+    ];
     const toggleLanguage = () => {
         const nextLanguage = (selectedLanguage?.code || 'en') === 'en' ? languages[1] : languages[0];
         onLanguageChange(nextLanguage);

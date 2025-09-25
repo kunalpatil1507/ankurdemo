@@ -375,7 +375,7 @@ export function FarmerDashboard({ selectedLanguage, user, onNavigate, onLanguage
                   <h3 className="text-lg font-semibold">{content.weatherTitle}</h3>
                   <div className="flex items-center space-x-2 mt-1">
                     <WeatherIcon className="w-6 h-6" />
-                    <span className="text-2xl font-bold">{weather.temperature}°C</span>
+                    <span className="t~ext-2xl font-bold">{weather.temperature}°C</span>
                   </div>
                 </div>
                 <div className="text-right">
@@ -486,7 +486,7 @@ export function FarmerDashboard({ selectedLanguage, user, onNavigate, onLanguage
           <SimpleButton
             onClick={() => onNavigate('your-crops')}
             variant="ghost"
-            className="flex flex-col items-center justify-center py-3 space-y-1 hover:bg-green-50"
+            className="flex flex-col items-center justify-center py-3 s pace-y-1 hover:bg-green-50"
           >
             <Sprout className="w-6 h-6 text-green-600" />
             <span className="text-xs text-green-700 font-medium">{content.yourCrops}</span>

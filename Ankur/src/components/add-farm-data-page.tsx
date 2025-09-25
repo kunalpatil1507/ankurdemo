@@ -149,7 +149,7 @@ export function AddFarmDataPage({ selectedLanguage, onNavigate }: AddFarmDataPag
               </div>
               <Slider
                 value={farmData.nitrogen}
-                onValueChange={(value) => updateValue('nitrogen', value)}
+                onValueChange={(value: number[]) => updateValue('nitrogen', value)}
                 max={200}
                 min={0}
                 step={5}
@@ -169,7 +169,7 @@ export function AddFarmDataPage({ selectedLanguage, onNavigate }: AddFarmDataPag
               </div>
               <Slider
                 value={farmData.phosphorus}
-                onValueChange={(value) => updateValue('phosphorus', value)}
+                onValueChange={(value: number[]) => updateValue('phosphorus', value)}
                 max={100}
                 min={0}
                 step={2}
@@ -189,7 +189,7 @@ export function AddFarmDataPage({ selectedLanguage, onNavigate }: AddFarmDataPag
               </div>
               <Slider
                 value={farmData.potassium}
-                onValueChange={(value) => updateValue('potassium', value)}
+                onValueChange={(value: number[]) => updateValue('potassium', value)}
                 max={80}
                 min={0}
                 step={1}
@@ -208,7 +208,7 @@ export function AddFarmDataPage({ selectedLanguage, onNavigate }: AddFarmDataPag
               </div>
               <Slider
                 value={farmData.ph}
-                onValueChange={(value) => updateValue('ph', value)}
+                onValueChange={(value: number[]) => updateValue('ph', value)}
                 max={9}
                 min={4}
                 step={0.1}
@@ -228,7 +228,7 @@ export function AddFarmDataPage({ selectedLanguage, onNavigate }: AddFarmDataPag
               </div>
               <Slider
                 value={farmData.moisture}
-                onValueChange={(value) => updateValue('moisture', value)}
+                onValueChange={(value: number[]) => updateValue('moisture', value)}
                 max={100}
                 min={0}
                 step={1}
@@ -262,7 +262,7 @@ export function AddFarmDataPage({ selectedLanguage, onNavigate }: AddFarmDataPag
               </div>
               <Slider
                 value={farmData.rainfall}
-                onValueChange={(value) => updateValue('rainfall', value)}
+                onValueChange={(value: number[]) => updateValue('rainfall', value)}
                 max={300}
                 min={0}
                 step={5}
@@ -285,7 +285,7 @@ export function AddFarmDataPage({ selectedLanguage, onNavigate }: AddFarmDataPag
               </div>
               <Slider
                 value={farmData.temperature}
-                onValueChange={(value) => updateValue('temperature', value)}
+                onValueChange={(value: number[]) => updateValue('temperature', value)}
                 max={50}
                 min={0}
                 step={1}

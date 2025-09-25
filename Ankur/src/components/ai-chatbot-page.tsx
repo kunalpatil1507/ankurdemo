@@ -167,7 +167,7 @@ export function AIChatbotPage({ selectedLanguage, onNavigate, initialMessage = '
   );
   const [isTyping, setIsTyping] = useState(false);
   const messagesEndRef = useRef<HTMLDivElement>(null);
-  const inputRef = useRef<HTMLInputElement>(null);
+const inputRef = useRef<HTMLTextAreaElement>(null);
 
   const langCode = selectedLanguage?.code || 'en';
   const content = chatContent[langCode as keyof typeof chatContent] || chatContent.en;

@@ -617,19 +617,19 @@ export function CropGuidance({ selectedLanguage, onNavigate, onLanguageChange }:
               <div className="space-y-4">
                   <div>
                       <h4 className="font-medium text-gray-600 flex items-center mb-1"><Tractor className="w-4 h-4 mr-2 text-yellow-600"/>{content.soilPreparation}</h4>
-                      <p className="text-sm text-gray-500 pl-6 border-l-2 border-yellow-200 ml-2 py-1">{content[selectedCrop.details.soilPrepKey as keyof typeof content]}</p>
+                      <p className="text-sm text-gray-500 pl-6 border-l-2 border-yellow-200 ml-2 py-1">{String(content[selectedCrop.details.soilPrepKey as keyof typeof content])}</p>
                   </div>
                   <div>
                       <h4 className="font-medium text-gray-600 flex items-center mb-1"><Biohazard className="w-4 h-4 mr-2 text-red-600"/>{content.commonDiseases}</h4>
-                      <p className="text-sm text-gray-500 pl-6 border-l-2 border-red-200 ml-2 py-1">{content[selectedCrop.details.diseasesKey as keyof typeof content]}</p>
+                      <p className="text-sm text-gray-500 pl-6 border-l-2 border-red-200 ml-2 py-1">{String(content[selectedCrop.details.diseasesKey as keyof typeof content])}</p>
                   </div>
                   <div>
                       <h4 className="font-medium text-gray-600 flex items-center mb-1"><Bug className="w-4 h-4 mr-2 text-green-600"/>{content.pestControl}</h4>
-                      <p className="text-sm text-gray-500 pl-6 border-l-2 border-green-200 ml-2 py-1">{content[selectedCrop.details.pestControlKey as keyof typeof content]}</p>
+                      <p className="text-sm text-gray-500 pl-6 border-l-2 border-green-200 ml-2 py-1">{String(content[selectedCrop.details.pestControlKey as keyof typeof content])}</p>
                   </div>
                   <div>
                       <h4 className="font-medium text-gray-600 flex items-center mb-1"><Sprout className="w-4 h-4 mr-2 text-cyan-600"/>{content.harvesting}</h4>
-                      <p className="text-sm text-gray-500 pl-6 border-l-2 border-cyan-200 ml-2 py-1">{content[selectedCrop.details.harvestingKey as keyof typeof content]}</p>
+                      <p className="text-sm text-gray-500 pl-6 border-l-2 border-cyan-200 ml-2 py-1">{String(content[selectedCrop.details.harvestingKey as keyof typeof content])}</p>
                   </div>
               </div>
           </div>
@@ -698,19 +698,19 @@ export function CropGuidance({ selectedLanguage, onNavigate, onLanguageChange }:
                   <React.Fragment key={season.seasonKey}>
                     <div className="flex flex-col items-center text-center">
                       <button onClick={() => setActiveRotationIndex(index)} className={`w-10 h-10 rounded-full flex items-center justify-center font-semibold text-white transition-all duration-300 ${activeRotationIndex === index ? `${season.colorClasses.buttonBg} scale-110` : 'bg-gray-300'}`}>{index + 1}</button>
-                      <span className={`mt-2 text-xs font-medium w-16 ${activeRotationIndex === index ? season.colorClasses.accent : 'text-gray-500'}`}>{content[season.seasonKey as keyof typeof content]}</span>
+                      <span className={`mt-2 text-xs font-medium w-16 ${activeRotationIndex === index ? season.colorClasses.accent : 'text-gray-500'}`}>{String(content[season.seasonKey as keyof typeof content])}</span>
                     </div>
                     {index < cropRotationData.length - 1 && (<div className="flex-1 h-0.5 bg-gray-200 -mx-2"></div>)}
                   </React.Fragment>
                 ))}
               </div>
               <div className={`p-3 rounded-lg border transition-all duration-300 ${activeSeasonData.colorClasses.bg} ${activeSeasonData.colorClasses.border}`}>
-                <h4 className={`font-semibold mb-2 text-sm ${activeSeasonData.colorClasses.text}`}>{content.cropForSeason} <span className={activeSeasonData.colorClasses.accent}>{content[activeSeasonData.cropKey as keyof typeof content]}</span></h4>
+                <h4 className={`font-semibold mb-2 text-sm ${activeSeasonData.colorClasses.text}`}>{content.cropForSeason} <span className={activeSeasonData.colorClasses.accent}>{String(content[activeSeasonData.cropKey as keyof typeof content])}</span></h4>
                 <ul className="space-y-1.5">
                   {activeSeasonData.benefitKeys.map(key => (
                       <li key={key} className={`flex items-start space-x-2 text-xs ${activeSeasonData.colorClasses.text}`}>
                           <CheckCircle2 className={`w-3.5 h-3.5 mt-0.5 flex-shrink-0 ${activeSeasonData.colorClasses.accent}`} />
-                          <span>{content[key as keyof typeof content]}</span>
+                          <span>{String(content[key as keyof typeof content])}</span>
                       </li>
                   ))}
                 </ul>
