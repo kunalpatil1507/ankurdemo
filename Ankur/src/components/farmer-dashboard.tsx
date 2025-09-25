@@ -14,7 +14,13 @@ interface FarmerDashboardProps {
   onNavigate: (screen: Screen) => void;
   onLanguageChange: (language: Language) => void;
 }
-
+export type User = {
+  name: string;
+  location: string;
+  fieldLocation?: {
+    address: string;
+  };
+};
 const dashboardContent = {
   en: {
     greeting: "Good morning",
@@ -375,7 +381,8 @@ export function FarmerDashboard({ selectedLanguage, user, onNavigate, onLanguage
                   <h3 className="text-lg font-semibold">{content.weatherTitle}</h3>
                   <div className="flex items-center space-x-2 mt-1">
                     <WeatherIcon className="w-6 h-6" />
-                    <span className="t~ext-2xl font-bold">{weather.temperature}°C</span>
+                    <span className="text-2xl font-bold">{weather.temperature}°C</span>
+
                   </div>
                 </div>
                 <div className="text-right">
@@ -523,3 +530,4 @@ export function FarmerDashboard({ selectedLanguage, user, onNavigate, onLanguage
     </div>
   );
 }
+

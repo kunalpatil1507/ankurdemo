@@ -5,7 +5,6 @@ import { Button } from './ui/button';
 import { Card, CardContent } from './ui/card';
 import { Badge } from './ui/badge';
 import { ImageWithFallback } from './figma/ImageWithFallback';
-import {your-profile} from "./your-profile";
 
 interface HomeScreenProps {
   selectedLanguage: Language | null;
@@ -131,7 +130,7 @@ export function HomeScreen({ selectedLanguage, user, onNavigate, onLogout }: Hom
           </div>
           <div className="flex items-center space-x-2">
             <Button
-              onClick={() => onNavigate('your-profile')}
+              onClick={() => onNavigate('profile')}
               variant="ghost"
               size="sm"
               className="text-white hover:bg-green-700 p-2"
@@ -225,7 +224,7 @@ export function HomeScreen({ selectedLanguage, user, onNavigate, onLogout }: Hom
 
         {mockRecommendations.length === 0 && (
           <div className="text-center py-8">
-            <div className="w-16 h-16 bg-gray-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <div className="w-16 h-16 bg-gray -100 rounded-full flex items-center justify-center mx-auto mb-4">
               <Plus className="w-8 h-8 text-gray-400" />
             </div>
             <p className="text-gray-500 mb-4">{content.noRecommendations}</p>

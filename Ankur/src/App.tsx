@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import farmerBackground from 'figma:asset/8a1cf999a373017bb787e752c83840b9f2d8c23a.png';
+// import farmerBackground from 'figma:asset/8a1cf999a373017bb787e752c83840b9f2d8c23a.png';
 import { SplashScreen } from './components/splash-screen';
 import { LanguageSelection } from './components/language-selection';
 import { LanguageSelector } from './components/language-selector';
@@ -28,6 +28,7 @@ import { CommunityPostPage } from './components/community-post-page';
 import { SoilTestRequestPage } from './components/soil-test-request-page';
 import { SoilAnalysisPage } from './components/soil-analysis-page';
 import { MarketPage } from './components/market-page';
+// import { Language } from '../App';
 
 export type Screen = 
   | 'splash'
@@ -201,7 +202,7 @@ export default function App() {
     <div 
       className="min-h-screen bg-gradient-to-b from-green-50 to-green-100 relative"
       style={{
-        backgroundImage: `url(${farmerBackground})`,
+        // backgroundImage: `url(${farmerBackground})`,
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         backgroundRepeat: 'no-repeat'
@@ -349,30 +350,30 @@ export default function App() {
           />
         )}
 
-        {currentScreen === 'ai-chatbot' && (
-          <AIChatbotPage 
-            selectedLanguage={selectedLanguage}
-            onNavigate={handleNavigate}
-            initialMessage={chatbotState.initialMessage}
-            initialHistory={chatbotState.chatHistory}
-          />
-        )}
+{currentScreen === 'ai-chatbot' && (
+  <AIChatbotPage 
+    selectedLanguage={selectedLanguage}
+    onNavigate={handleNavigate}
+    initialMessage={chatbotState.initialMessage}
+    initialHistory={chatbotState.chatHistory}
+  />
+)}
 
-        {currentScreen === 'soil-test' && (
-          <SoilTestPage 
-            selectedLanguage={selectedLanguage}
-            onNavigate={handleNavigate}
-            onLanguageChange={handleLanguageChange}
-          />
-        )}
+{currentScreen === 'soil-test' && (
+  <SoilTestPage 
+    selectedLanguage={selectedLanguage}
+    onNavigate={handleNavigate}
+    onLanguageChange={handleLanguageChange}
+  />
+)}
 
-        {currentScreen === 'disease-detection-new' && (
-          <DiseaseDetectionNew 
-            selectedLanguage={selectedLanguage}
-            onNavigate={handleNavigate}
-            onLanguageChange={handleLanguageChange}
-          />
-        )}
+{currentScreen === 'government-schemes' && (
+  <GovernmentSchemes 
+    selectedLanguage={selectedLanguage}
+    onNavigate={handleNavigate}
+    onLanguageChange={handleLanguageChange}
+  />
+)}
 
         {currentScreen === 'government-schemes' && (
           <GovernmentSchemes 

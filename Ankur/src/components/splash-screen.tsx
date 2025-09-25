@@ -1,9 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Sprout, Leaf } from 'lucide-react';
 import ankurLogo from '../assets/ankur.png';
-import farmerBackground from '../assets/farmer.png';
-
-// Step 1: Import the new background image
+import farmerBackground from '../assets/farmer-background.jpg';
 
 export function SplashScreen() {
   const [currentTextIndex, setCurrentTextIndex] = useState(0);

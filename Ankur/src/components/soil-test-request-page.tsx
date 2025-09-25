@@ -21,7 +21,12 @@ const LanguageSelector = ({ selectedLanguage, onLanguageChange, variant }: { sel
         <select 
             className="bg-green-700 text-white rounded-md p-1"
             value={selectedLanguage?.code || 'en'} 
-            onChange={(e) => onLanguageChange({ code: e.target.value, name: e.target.value === 'en' ? 'English' : 'Hindi' })}
+            onChange={(e) => onLanguageChange({ 
+              code: e.target.value, 
+              name: e.target.value === 'en' ? 'English' : 'Hindi',
+              nativeName: e.target.value === 'en' ? 'English' : 'हिन्दी',
+              flag: e.target.value === 'en' ? '🇬🇧' : '🇮🇳'
+            })}
         >
             <option value="en">EN</option>
             <option value="hi">HI</option>
